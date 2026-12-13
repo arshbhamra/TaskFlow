@@ -1,5 +1,5 @@
-import Counter from '../src/components/Counter'
-import './index.css'
+import Counter from './components/Counter'
+import './css/index.css'
 function App(){
     return (
         <Counter />
