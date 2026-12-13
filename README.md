@@ -6,6 +6,13 @@ TaskFlow is a practical frontend development project focused on building a maint
 
 The project is being developed incrementally, with features organized into GitHub Issues, implemented through feature branches, and reviewed through Pull Requests.
 
+## How to run
+
+```bash
+   npm install
+   npm run dev
+```
+
 ## Project Overview
 
 TaskFlow aims to provide a simple interface for organizing and managing daily tasks.
@@ -26,14 +33,14 @@ The application will gradually introduce common frontend development concepts, i
 
 ## Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| React | UI development |
-| TypeScript | Static typing |
-| Vite | Development environment and build tool |
-| React Router | Application routing |
-| Fetch API | HTTP communication |
-| CSS | Styling and responsive layouts |
-| Git & GitHub | Version control and collaboration |
+| Technology   | Purpose                                |
+| ------------ | -------------------------------------- |
+| React        | UI development                         |
+| TypeScript   | Static typing                          |
+| Vite         | Development environment and build tool |
+| React Router | Application routing                    |
+| Fetch API    | HTTP communication                     |
+| CSS          | Styling and responsive layouts         |
+| Git & GitHub | Version control and collaboration      |
 
 Additional libraries may be introduced when they serve a practical requirement.
